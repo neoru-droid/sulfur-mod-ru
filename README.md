@@ -8,7 +8,7 @@
 
 - **Бесплатная версия Day-0 Lite, таблица `.CT` и стартовый сейв:** [GitHub Releases v1.0.0](https://github.com/neoru-droid/sulfur-mod-ru/releases/tag/v1.0.0)
 - **Страница игры с видео-демо и всеми ссылками:** [neoru-droid.github.io/games/sulfur/](https://neoru-droid.github.io/games/sulfur/)
-- **Полная версия «Книга Прихода» (ранний доступ до 16 декабря, 120 / 150 ₽, затем откроется всем):** [Boosty](https://boosty.to/cd_tixo)
+- **Полная версия «Книга Прихода» (ранний доступ до 16 декабря, 120 / 150 ₽, затем откроется всем):** [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
 - **Фиксы под патчи Steam и новые релизы:** [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Что входит в набор
