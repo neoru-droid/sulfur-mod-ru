@@ -1,31 +1,32 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/) · [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
 
-# SULFUR - Mod Menu & Cheat Engine Table (.CT)
+# SULFUR - Parish Book Mod Menu & Cheat Engine Table (.CT)
 
-Book of the Parish for SULFUR 1.0: death loot insurance, 1,781-recipe Cookbook, Oil Workshop, item catalog, 14 biomes, free Lite, .CT table, and save.
+Parish Book v1.2 for SULFUR 1.0 (0 .exe drop-in): death loot insurance, 1,781-recipe Cookbook, Weapon & Oil Workshop, item catalog, 14 biome teleports, .CT table, and Church starter save.
 
-Interface: EN / RU
+Interface: EN / RU (auto-detected, toggleable in the header)
 
 ## Features
 
-- Book of the Parish Full (Early Access): keep loot on death, Oil Workshop (1-click oil removal, caliber swap), 1,781-recipe Cookbook, item catalog, and 14 biome teleports
-- Free Book of the Parish Lite (0 .exe, Steam Deck): god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, .sss save backup, and 1,781-recipe Cookbook
-- Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps, and all 6 ammo calibers)
+- **Combat & Hub (`F1` / `L3 + R3`):** death loot insurance (keep equipped weapons, oils, armor, and backpack on death), god mode (`Alt+1`/`Alt+2`), infinite ammo (`Alt+3`), unbreakable weapons (`Alt+4`), auto-cleanse debuffs (`Alt+5`), Amulet recharge, Return to Church, Sulf Coins / Stamps / 6 ammo calibers, and 1-click `.sss` save backup (`Alt+0` resets all active modes)
+- **Live Cookbook:** 1,781 in-game recipes with craftable highlights from your backpack and stash, search, native icons, and recipe learning
+- **Weapon & Oil Workshop:** inspect active gun, remove any oil in 1 click, swap caliber (`9mm`, `12 Ga`, `5.56`, `7.62`, `.50 BMG`, `Energy`), repair, add rank XP, and preview stat deltas before applying oils or scrolls
+- **Live Item Catalog & 14 Biomes:** spawn weapons, oils, scrolls, armor, attachments, food, and misc items with free backpack slot counter; teleport across all 14 SULFUR 1.0 locations and adjust world speed (`0.5x` to `1.5x`)
+- **Extras:** Cheat Engine `.CT` table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulf Coins, 50 Stamps, and starter ammo across all 6 calibers)
 
 ## Install
 
-1. Full version (Windows): extract Sulfur-Trainer-RU-v1.1.zip and run Sulfur-Trainer-Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.
-2. Free Lite version: extract Sulfur-Lite-CheatMod-RU-v1.1.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Open with F1 or L3 + R3 and switch RU / EN in the header.
-3. Cheat Engine .CT & save: open Sulfur_RU_v1.1.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\AppData\LocalLow\Perfect Random\Sulfur\.
+1. **Windows (0 .exe drop-in):** close SULFUR, extract `Sulfur-BookOfParish-Nexus-v1.2.zip`, and copy `winhttp.dll` and the `BookOfParish` folder next to `Sulfur.exe`. Launch the game and press `F1` (`L3 + R3` on gamepad). To uninstall, delete `winhttp.dll` and `BookOfParish`.
+2. **Steam Deck / Linux (Proton):** extract `Sulfur-BookOfParish-Nexus-v1.2.zip` and run `sh install-steamdeck.sh` (uses Unity native autoload with zero launch options). Uninstall: `sh install-steamdeck.sh --uninstall`.
+3. **Cheat Engine `.CT` & save:** open `Sulfur_RU_v1.1.CT` in Cheat Engine 7.5+ (`Sulfur.exe`); copy `Sulfur_SaveSlot_1.sss` into `%USERPROFILE%\AppData\LocalLow\Perfect Random\Sulfur\`.
 
-VirusTotal: [Sulfur-Trainer-RU-v1.1.zip - 7/67](https://www.virustotal.com/gui/file/d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467) · [Sulfur-Lite-CheatMod-RU-v1.1.zip - 0/66](https://www.virustotal.com/gui/file/36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd) · [Sulfur-CheatTable-RU-v1.1.zip - 0/64](https://www.virustotal.com/gui/file/54f6f55c1a677c299b2ad84203eaafb2419d43790c4b67586fe4af0449a587e2) · [Sulfur-Save-Church-RU-v1.1.zip - 0/59](https://www.virustotal.com/gui/file/e935476bd5e83934c3045e141e951c50d16ec3e10647fd2ace02b83af40331e6)
+VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.com/gui/file/5044b2c5c7a12a0403f6cdd2cd911eb504ff26c6b8dd547b9138e222bbf7869a) · [Sulfur-CheatTable-RU-v1.1.zip - 0/64](https://www.virustotal.com/gui/file/54f6f55c1a677c299b2ad84203eaafb2419d43790c4b67586fe4af0449a587e2) · [Sulfur-Save-Church-RU-v1.1.zip - 0/59](https://www.virustotal.com/gui/file/e935476bd5e83934c3045e141e951c50d16ec3e10647fd2ace02b83af40331e6)
 
 ## Links
 
+- [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/sulfur/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -33,37 +34,29 @@ VirusTotal: [Sulfur-Trainer-RU-v1.1.zip - 7/67](https://www.virustotal.com/gui/f
 
 <a id="ru"></a>
 
-# SULFUR - «Книга Прихода» (v1.1)
+# SULFUR - «Книга Прихода» (v1.2)
 
-«Книга Прихода» `v1.1` для **SULFUR 1.0** (патч 1.0.0, Windows и Steam Deck / Linux, встроенный переключатель языка `RU / EN` в шапке книги и установщике): внутриигровое окно с живой Кулинарной книгой, Мастерской оружия и масел, страховкой лута при смерти, Каталогом, телепортом по 14 биомам, а также таблица Cheat Engine и стартовое сохранение в Церкви.
+«Книга Прихода» `v1.2` для **SULFUR 1.0** (патч 1.0.0, 0 `.exe`, Windows и Steam Deck / Linux, переключатель `RU / EN` в шапке окна): внутриигровое окно со страховкой лута при смерти, живой Кулинарной книгой на 1 781 рецепт, Мастерской оружия и масел, Каталогом и телепортом по 14 биомам, а также таблица Cheat Engine и стартовое сохранение в Церкви.
 
 ![Обложка SULFUR Книга Прихода](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Бесплатная версия Day-0 Lite, таблица `.CT` и стартовый сейв:** [GitHub Releases v1.1.0](https://github.com/neoru-droid/sulfur-mod-ru/releases/tag/v1.1.0)
-- **Страница игры с видео-демо и всеми ссылками:** [neoru-droid.github.io/games/sulfur/](https://neoru-droid.github.io/games/sulfur/)
-- **Полная версия «Книга Прихода» (ранний доступ до 16 декабря, 120 / 150 ₽, затем откроется всем):** [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
-- **Фиксы под патчи Steam и новые релизы:** [Telegram @neoru_droid](https://t.me/neoru_droid)
+- **Единый пакет «Книга Прихода» v1.2 (0 `.exe`), таблица `.CT` и стартовый сейв:** [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
+- **Страница игры с видео-демо и скриншотами:** [neoru-droid.github.io/games/sulfur/](https://neoru-droid.github.io/games/sulfur/)
 
 ## Что входит в набор
 
-### 1. Бесплатная версия Day-0 Lite (`Sulfur-Lite-CheatMod-RU-v1.1.zip`, VT 0/66)
-- **Бой и выживание (`F1` / `L3 + R3`):** неуязвимость, бесконечные патроны, неломаемое оружие, полный заряд Амулета, возврат в Церковь, снятие дебаффов, пополнение Сульф-монет, Марок и всех 6 калибров.
-- **Живая русская Кулинарная книга:** 1 781 рецепт из базы игры, поиск с учётом `ё/е`, родные иконки и зелёная подсветка блюд, которые можно сварить из вашего рюкзака.
-- **Локальный бэкап сохранения `.sss`:** резервная копия активного слота и восстановление в 1 клик.
-- Открытые скрипты (`install-manual.bat` и `install-steamdeck.sh`) с полным откатом исходных файлов.
+### 1. «Книга Прихода» (`Sulfur-BookOfParish-Nexus-v1.2.zip`, 0 `.exe`)
+- **Бой и Приход (`F1` / `L3 + R3`):** страховка лута при смерти (оружие с маслами, броня и рюкзак возвращаются в Церковь без включения игрового флага читов), неуязвимость, бесконечные патроны, неломаемое оружие, заряд Амулета, возврат в Церковь, казна (Сульф-монеты, Марки, 6 калибров) и бэкап сохранения `.sss` в 1 клик.
+- **Живая Кулинарная книга:** 1 781 рецепт из базы игры, поиск с учётом `ё/е`, родные иконки, подсветка блюд из текущего рюкзака и сундука, изучение рецептов.
+- **Мастерская оружия и масел:** активный ствол в руках, снятие любого масла в 1 клик, смена калибра (`9 мм`, `12 к.`, `5.56`, `7.62`, `.50 BMG`, `Энерго`), ремонт, ранг и превью статов до нанесения масла или свитка.
+- **Живой Каталог и спавнер:** оружие, масла, свитки, броня, обвесы, еда и расходники с родными спрайтами, подсчётом свободных клеток рюкзака и сортировкой.
+- **Мир и биомы:** телепорт по всем 14 локациям SULFUR 1.0 (Церковь, Акты I-III, Финальная Церковь, Бесконечный режим), скорость игры (`0.5x` / `0.75x` / `1.0x` / `1.5x`) и автоснятие дебаффов.
 
-### 2. Полная версия «Книга Прихода» (`Sulfur-Trainer-RU-v1.1.zip`, VT 7/67)
-Всё из Lite, плюс 4 крупных инструмента:
-- **Страховка лута при смерти:** экипировка, пушки с маслами и рюкзак возвращаются с вами в Церковь при гибели (без включения игрового флага читов).
-- **Мастерская оружия и масел:** активный ствол в руках, снятие любого масла в 1 клик, смена калибра (`9 мм`, `12 к.`, `5.56`, `7.62`, `.50 BMG`, `Энерго`), ремонт, ранг и русское превью статов до нанесения масла.
-- **Живой русский Каталог и спавнер:** оружие, масла, свитки, броня, обвесы, еда и расходники с родными спрайтами, подсчётом свободных клеток рюкзака и сортировкой.
-- **Телепорт по 14 биомам 1.0 + мир:** Церковь, Акт I, Акт II, Акт III, Финальная Церковь, Бесконечный режим, Slow-Mo (`0.5x` / `0.75x` / `1.0x` / `1.5x`) и автоснятие дебаффов.
-
-### 3. Таблица Cheat Engine (`Sulfur_RU_v1.1.CT`, VT 0/64) и Стартовый сейв (`Sulfur-Save-Church-RU-v1.1.zip`, VT 0/59)
-- **Таблица `.CT`:** 5 базовых числовых скриптов (здоровье, бесконечные патроны всех 6 калибров, неломаемое оружие, заряд Амулета `+3`, `+5 000` Сульф-монет и `+10` Марок).
-- **Стартовое сохранение:** чистый слот в Церкви после пролога (`15 000` монет с собой + `25 000` в казне, `25 + 25` Марок, полный Амулет и стартовый запас патронов всех калибров).
+### 2. Таблица Cheat Engine (`Sulfur_RU_v1.1.CT`, VT 0/64) и Стартовое сохранение (`Sulfur-Save-Church-RU-v1.1.zip`, VT 0/59)
+- **Таблица `.CT`:** 5 обратимых скриптов (здоровье, бесконечные патроны 6 калибров, неломаемое оружие, заряд Амулета `+3`, `+5 000` Сульф-монет и `+10` Марок).
+- **Стартовое сохранение:** слот в Церкви после пролога без флага читов (`15 000` монет с собой + `25 000` в казне, `25 + 25` Марок, заряд Амулета `3/3` и стартовый запас всех 6 калибров).
 
 ## Скриншоты
 
@@ -75,26 +68,22 @@ VirusTotal: [Sulfur-Trainer-RU-v1.1.zip - 7/67](https://www.virustotal.com/gui/f
 
 ![Живой русский Каталог и выдача оружия в рюкзак](docs/screenshots/04_full_catalog.png)
 
-![Бесплатная версия Day-0 Lite в Церкви](docs/screenshots/06_lite_combat.png)
+![Телепорт по 14 биомам и управление скоростью мира](docs/screenshots/05_full_world.png)
 
 ![Таблица Cheat Engine поверх живой игры](docs/screenshots/11_ce_table.png)
 
 ## Установка
 
-### Windows (бесплатная версия Lite)
-1. Закройте игру и распакуйте `Sulfur-Lite-CheatMod-RU-v1.1.zip` целиком в отдельную папку.
-2. Запустите `install-manual.bat` и выберите `1` (установка) или `2` (удаление и возврат оригинальных файлов).
-3. В игре нажмите `F1` (или `L3 + R3` на геймпаде).
-
-### Windows (полная версия Full)
-1. Закройте игру, распакуйте `Sulfur-Trainer-RU-v1.1.zip` целиком (не вытаскивайте `.exe` без папки `payload/`).
-2. Запустите `Sulfur-Trainer-Setup.exe` и нажмите «Установить мод-меню».
-3. В игре откройте окно по `F1` или `L3 + R3`.
+### Windows (0 `.exe`, копирование в папку игры)
+1. Закройте игру и распакуйте `Sulfur-BookOfParish-Nexus-v1.2.zip`.
+2. Скопируйте `winhttp.dll` и папку `BookOfParish` рядом с `Sulfur.exe`.
+3. Запустите игру и нажмите `F1` (или `L3 + R3` на геймпаде), `Alt+0` сбрасывает все режимы.
+4. Удаление: удалите `winhttp.dll` и папку `BookOfParish` из папки игры.
 
 ### Steam Deck / Linux (Proton)
-1. Распакуйте архив Lite или Full и выполните в терминале `sh install-steamdeck.sh`.
-2. В игре открывайте окно кнопками `L3 + R3` (нажатие обоих стиков), вкладки переключаются `LB / RB`, закрытие по `B`.
-3. Для удаления выполните `sh install-steamdeck.sh --uninstall`.
+1. Распакуйте `Sulfur-BookOfParish-Nexus-v1.2.zip` и выполните в терминале `sh install-steamdeck.sh` (работает через штатный автозагрузчик Unity без параметров запуска).
+2. Открытие окна в игре: `L3 + R3`, вкладки: `LB / RB`, закрытие: `B`.
+3. Удаление: `sh install-steamdeck.sh --uninstall`.
 
 ### Таблица Cheat Engine (`.CT`) и Стартовое сохранение
 - **`.CT`:** откройте `Sulfur_RU_v1.1.CT` в Cheat Engine 7.5+, выберите процесс `Sulfur.exe` после загрузки мира и включайте нужные строки по одной (без `Ctrl+A`).
@@ -102,10 +91,9 @@ VirusTotal: [Sulfur-Trainer-RU-v1.1.zip - 7/67](https://www.virustotal.com/gui/f
 
 ## Проверка VirusTotal
 
-- [Sulfur-Lite-CheatMod-RU-v1.1.zip (0/66)](https://www.virustotal.com/gui/file/36855a7e700975d8735191f99211c7d15affa8454afa957211404be091e6c4fd)
+- [Sulfur-BookOfParish-Nexus-v1.2.zip (0/66)](https://www.virustotal.com/gui/file/5044b2c5c7a12a0403f6cdd2cd911eb504ff26c6b8dd547b9138e222bbf7869a)
 - [Sulfur-CheatTable-RU-v1.1.zip (0/64)](https://www.virustotal.com/gui/file/54f6f55c1a677c299b2ad84203eaafb2419d43790c4b67586fe4af0449a587e2)
 - [Sulfur-Save-Church-RU-v1.1.zip (0/59)](https://www.virustotal.com/gui/file/e935476bd5e83934c3045e141e951c50d16ec3e10647fd2ace02b83af40331e6)
-- [Sulfur-Trainer-RU-v1.1.zip (7/67)](https://www.virustotal.com/gui/file/d68ccb84ad2cfe05a4a71219de7e1839e11f01526d70a34f757d2ec911d7a467)
 
 ## Обратная связь
 
