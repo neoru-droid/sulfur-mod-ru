@@ -1,3 +1,38 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
+
+# SULFUR - Mod Menu & Cheat Engine Table (.CT)
+
+Book of the Parish for SULFUR 1.0: death loot insurance, 1,781-recipe Cookbook, Oil Workshop, item catalog, 14 biomes, free Lite, .CT table, and save.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Book of the Parish Full (Early Access): keep loot on death, Oil Workshop (1-click oil removal, caliber swap), 1,781-recipe Cookbook, item catalog, and 14 biome teleports
+- Free Book of the Parish Lite (0 .exe, Steam Deck): god mode (Alt+1), infinite ammo (Alt+2), durability (Alt+3), Amulet charge, treasury, .sss save backup, and 1,781-recipe Cookbook
+- Cheat Engine .CT table (5 reversible Unity Mono scripts) and post-prologue Church starter save (40,000 Sulfcoins, 50 Stamps, and all 6 ammo calibers)
+
+## Install
+
+1. Full version (Windows): extract Sulfur-Trainer-RU-v1.0.zip and run Setup.exe (or install-manual.bat). On Steam Deck / Linux, run sh install-steamdeck.sh.
+2. Free Lite version: extract Sulfur-Lite-CheatMod-RU-v1.0.zip and run install-manual.bat (on Steam Deck: sh install-steamdeck.sh). Open the menu in-game with F1 or L3 + R3.
+3. Cheat Engine .CT & save: open Sulfur_RU_v1.0.CT in Cheat Engine 7.5+ (Sulfur.exe); copy starter Sulfur_SaveSlot_1.sss to %USERPROFILE%\AppData\LocalLow\Perfect Random\Sulfur\.
+
+VirusTotal: [Sulfur-Trainer-RU-v1.0.zip - 1/67](https://www.virustotal.com/gui/file/8e926c333914825d0e3a3d37c45ba74d5e1ee5b5739483d2e545af3969730e67) · [Sulfur-Lite-CheatMod-RU-v1.0.zip - 0/66](https://www.virustotal.com/gui/file/d95f8449c64774d560f9af44cc71c24550672d13741d31220b279cb0f9f55eb2) · [Sulfur-CheatTable-RU-v1.0.zip - 0/64](https://www.virustotal.com/gui/file/90c73fc437b5eb0f3d699651009133a4e420d20397d17e813eb593b158baa1ae) · [Sulfur-Save-Church-RU-v1.0.zip - 0/63](https://www.virustotal.com/gui/file/bc925521c838cea4d2accbf3cae7311d23a65a23ef52a1ff467962d0ce3c2c3e)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/sulfur/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # SULFUR - «Книга Прихода» (v1.0)
 
 «Книга Прихода» для **SULFUR 1.0** (патч 1.0.0, Windows и Steam Deck / Linux): внутриигровое окно с живой Кулинарной книгой, Мастерской оружия и масел, страховкой лута при смерти, Каталогом, телепортом по 14 биомам, а также таблица Cheat Engine и стартовое сохранение в Церкви.
