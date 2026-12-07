@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/) · [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/) · [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
 
 # SULFUR - Parish Book Mod Menu & Cheat Engine Table (.CT)
 
@@ -32,7 +32,7 @@ VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.c
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # SULFUR - «Книга Прихода» (v1.2)
 
