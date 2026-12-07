@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/) · [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/)
 
 # SULFUR - Parish Book Mod Menu & Cheat Engine Table (.CT)
 
-Parish Book v1.2 for SULFUR 1.0 (0 .exe drop-in): death loot insurance, 1,781-recipe Cookbook, Weapon & Oil Workshop, item catalog, 14 biome teleports, .CT table, and Church starter save.
+Parish Book v1.2 for SULFUR 1.0 (drop-in): death loot insurance, 1,781-recipe Cookbook, Weapon & Oil Workshop, item catalog, 14 biome teleports, .CT table, and Church starter save.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/sulfur/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
 
 Interface: EN / RU (auto-detected, toggleable in the header)
 
@@ -17,7 +21,7 @@ Interface: EN / RU (auto-detected, toggleable in the header)
 
 ## Install
 
-1. **Windows (0 .exe drop-in):** close SULFUR, extract `Sulfur-BookOfParish-Nexus-v1.2.zip`, and copy `winhttp.dll` and the `BookOfParish` folder next to `Sulfur.exe`. Launch the game and press `F1` (`L3 + R3` on gamepad). To uninstall, delete `winhttp.dll` and `BookOfParish`.
+1. **Windows (drop-in):** close SULFUR, extract `Sulfur-BookOfParish-Nexus-v1.2.zip`, and copy `winhttp.dll` and the `BookOfParish` folder next to `Sulfur.exe`. Launch the game and press `F1` (`L3 + R3` on gamepad). To uninstall, delete `winhttp.dll` and `BookOfParish`.
 2. **Steam Deck / Linux (Proton):** extract `Sulfur-BookOfParish-Nexus-v1.2.zip` and run `sh install-steamdeck.sh` (uses Unity native autoload with zero launch options). Uninstall: `sh install-steamdeck.sh --uninstall`.
 3. **Cheat Engine `.CT` & save:** open `Sulfur_RU_v1.1.CT` in Cheat Engine 7.5+ (`Sulfur.exe`); copy `Sulfur_SaveSlot_1.sss` into `%USERPROFILE%\AppData\LocalLow\Perfect Random\Sulfur\`.
 
@@ -36,18 +40,23 @@ VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.c
 
 # SULFUR - «Книга Прихода» (v1.2)
 
-«Книга Прихода» `v1.2` для **SULFUR 1.0** (патч 1.0.0, 0 `.exe`, Windows и Steam Deck / Linux, переключатель `RU / EN` в шапке окна): внутриигровое окно со страховкой лута при смерти, живой Кулинарной книгой на 1 781 рецепт, Мастерской оружия и масел, Каталогом и телепортом по 14 биомам, а также таблица Cheat Engine и стартовое сохранение в Церкви.
+«Книга Прихода» `v1.2` для **SULFUR 1.0** (патч 1.0.0, Windows и Steam Deck / Linux, переключатель `RU / EN` в шапке окна): внутриигровое окно со страховкой лута при смерти, живой Кулинарной книгой на 1 781 рецепт, Мастерской оружия и масел, Каталогом и телепортом по 14 биомам, а также таблица Cheat Engine и стартовое сохранение в Церкви.
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/sulfur/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Обложка SULFUR Книга Прихода](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Единый пакет «Книга Прихода» v1.2 (0 `.exe`), таблица `.CT` и стартовый сейв:** [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
-- **Страница игры с видео-демо и скриншотами:** [neoru-droid.github.io/games/sulfur/](https://neoru-droid.github.io/games/sulfur/)
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/sulfur/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Что входит в набор
 
-### 1. «Книга Прихода» (`Sulfur-BookOfParish-Nexus-v1.2.zip`, 0 `.exe`)
+### 1. «Книга Прихода» (`Sulfur-BookOfParish-Nexus-v1.2.zip`)
 - **Бой и Приход (`F1` / `L3 + R3`):** страховка лута при смерти (оружие с маслами, броня и рюкзак возвращаются в Церковь без включения игрового флага читов), неуязвимость, бесконечные патроны, неломаемое оружие, заряд Амулета, возврат в Церковь, казна (Сульф-монеты, Марки, 6 калибров) и бэкап сохранения `.sss` в 1 клик.
 - **Живая Кулинарная книга:** 1 781 рецепт из базы игры, поиск с учётом `ё/е`, родные иконки, подсветка блюд из текущего рюкзака и сундука, изучение рецептов.
 - **Мастерская оружия и масел:** активный ствол в руках, снятие любого масла в 1 клик, смена калибра (`9 мм`, `12 к.`, `5.56`, `7.62`, `.50 BMG`, `Энерго`), ремонт, ранг и превью статов до нанесения масла или свитка.
@@ -74,7 +83,7 @@ VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.c
 
 ## Установка
 
-### Windows (0 `.exe`, копирование в папку игры)
+### Windows (копирование в папку игры)
 1. Закройте игру и распакуйте `Sulfur-BookOfParish-Nexus-v1.2.zip`.
 2. Скопируйте `winhttp.dll` и папку `BookOfParish` рядом с `Sulfur.exe`.
 3. Запустите игру и нажмите `F1` (или `L3 + R3` на геймпаде), `Alt+0` сбрасывает все режимы.
