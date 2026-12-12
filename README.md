@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/sulfur/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/sulfur/)
 
 # SULFUR - Parish Book Mod Menu & Cheat Engine Table (.CT)
 
 Parish Book v1.2 for SULFUR 1.0 (drop-in): death loot insurance, 1,781-recipe Cookbook, Weapon & Oil Workshop, item catalog, 14 biome teleports, .CT table, and Church starter save.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/sulfur/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/sulfur/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4)
 
@@ -30,8 +30,8 @@ VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.c
 ## Links
 
 - [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases)
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/sulfur/)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [English Showcase (demo & screenshots)](https://neoru-droid.com/en/games/sulfur/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -42,7 +42,7 @@ VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.c
 
 «Книга Прихода» `v1.2` для **SULFUR 1.0** (патч 1.0.0, Windows и Steam Deck / Linux, переключатель `RU / EN` в шапке окна): внутриигровое окно со страховкой лута при смерти, живой Кулинарной книгой на 1 781 рецепт, Мастерской оружия и масел, Каталогом и телепортом по 14 биомам, а также таблица Cheat Engine и стартовое сохранение в Церкви.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/sulfur/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/sulfur/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -50,7 +50,7 @@ VirusTotal: [Sulfur-BookOfParish-Nexus-v1.2.zip - 0/66](https://www.virustotal.c
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/sulfur/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/sulfur/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/sulfur-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
